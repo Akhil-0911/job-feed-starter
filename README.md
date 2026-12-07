@@ -3,7 +3,7 @@
 A small Python job feed. `jobfeed/feed.py` cleans `data/jobs.json` (325 fictional posts) into a fresher-only feed.
 All tests pass now (the original three are unchanged). What broke and what changed: see `NOTES.md`.
 
-**Live:** page: _add link_ · API: _add link_
+**Live:** page: https://akhil-0911.github.io/job-feed-starter/ · API: not deployed (run locally, see below)
 
 ## Run it
 
@@ -29,5 +29,5 @@ python -m http.server 8080 --directory web          # page on http://127.0.0.1:8
 
 ## Deploy
 
-- **Page:** publish the `web/` folder as a static site (Netlify drop, Vercel, GitHub Pages).
+- **Page:** deployed to GitHub Pages by `.github/workflows/pages.yml` on every push to `main`.
 - **API:** any Python host. Start command `python -m jobfeed.server` with `HOST=0.0.0.0`; it reads `PORT` from the environment. No dependencies.
